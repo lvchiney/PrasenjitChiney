@@ -182,9 +182,9 @@ My sweet spot is the intersection of **Infrastructure as Code**, **DevSecOps aut
 
 <div align="center">
 
-[[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prasenjitchiney)](https://www.linkedin.com/in/prasenjit-chiney-07458288/)
-[![Email](https://img.shields.io/badge/Email-lvchiney%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lvchiney@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lvchiney)
+<a href="https://www.linkedin.com/in/prasenjit-chiney-07458288/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:lvchiney@gmail.com"><img src="https://img.shields.io/badge/Email-lvchiney%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/lvchiney"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 **Open to:** Senior Cloud Platform Engineer · Azure Solutions Architect · Azure AI Engineer roles  
 **Available for:** Contract | Permanent | Remote | International
@@ -195,6 +195,13 @@ My sweet spot is the intersection of **Infrastructure as Code**, **DevSecOps aut
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:50E6FF,100:0078D4&height=100&section=footer" width="100%"/>
+
+*"Building enterprise cloud platforms that scale, secure, and sustain."*
+
+![Profile Views](https://komarev.com/ghpvc/?username=lvchiney&color=0078D4&style=flat-square&label=Profile+Views)
+
+</div>
+
 
 *"Building enterprise cloud platforms that scale, secure, and sustain."*
 
